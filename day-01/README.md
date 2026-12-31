@@ -1,11 +1,10 @@
 # Day 1: Set up Python, Colab and GitHub
 
-What I built: ...
+What I built: Created a GitHub repository connection in Google Colab and wrote a Python program (hello.py) using the platform and datetime modules.
 
-What it printed: ...
+What it printed: My name, today's date, my internship goal of building an AI chatbot for my campus, and the installed Python version.
 
-What I learned: ...
-
+What I learned: How to clone a GitHub repository into Google Colab, create Python files, use Python modules, and execute a Python program from the repository folder
 ![output](output_day1.png)
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
