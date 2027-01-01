@@ -1,10 +1,15 @@
 # Day 2: Data with pandas
 
-What I built: ...
+What I built: Explored a dataset of 200 students using python and pandas
 
-What it printed: ...
+What it printed: 200 rows and 8 columns, an average score of 60.7, and 144 students passed. EEE had the highest branch average (64.0)
 
-What I learned: ...
+What I learned: How to use pandas functions like read_csv(), head(), shape, value_counts(), groupby() and isna().sum() to explore data
+
+What surprised me:
+1. The average score was only 60.7, although 144 out of 200 students passed
+2. EEE had the highest average score (64.0), while ECE had the lowest (57.6)
+3. MECH had the most students (51), while CSE had the fewest (23)
 
 ![output](output_day2.png)
 
