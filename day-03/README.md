@@ -1,10 +1,18 @@
 # Day 3: Your first ML model
 
-What I built: ...
+What I built: Trained my first Decision Tree Classifier using the Iris flower dataset with Python and scikit-learn
 
-What it printed: ...
+What it printed: Train rows: 120, Test rows: 30. Accuracy: 100.0%. The predicted flower was Setosa
 
-What I learned: ...
+What I learned: Training data teaches the model, while testing data checks its performance. A decision tree learns patterns using if-then rules to make predictions
+
+With random_state=42, the model achieved 100.0% accuracy.
+
+With random_state=7, the model achieved 90.0% accuracy.
+
+Why did accuracy change?
+
+Changing the random state changes how the dataset is split into training and testing data. Different training examples can lead to different model performance.
 
 ![output](output_day3.png)
 
