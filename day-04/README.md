@@ -1,10 +1,16 @@
 # Day 4: Is my model good? Evaluate it
 
-What I built: ...
+What I built: Evaluated a Decision Tree model using a confusion matrix, classification report and accuracy score
 
-What it printed: ...
+What it printed: The model achieved 100% test accuracy. The tiny training set achieved 100% training accuracy but only 56.7% test accuracy
 
-What I learned: ...
+What I learned: Overfitting happens when a model memorizes training data but performs poorly on unseen data. A confusion matrix helps identify correct and incorrect predictions
+
+Why does the model perform badly on test data?
+
+The decision tree achieved 100% training accuracy because it learned the small training dataset very closely.
+However, it achieved only 56.7% test accuracy because it could not predict unseen data accurately.
+This is called overfitting, where a model performs well on training data but poorly on new data
 
 ![output](output_day4.png)
 
