@@ -1,10 +1,10 @@
 # Day 7: Ready-made AI with Hugging Face
 
-What I built: ...
+What I built: Built a sentiment analysis program using a pretrained DistilBERT model to classify food reviews as positive or negative.
 
-What it printed: ...
+What it printed: Classified all five food reviews as POSITIVE with confidence scores between 0.999 and 1.000. Saved the results in results.csv.
 
-What I learned: ...
+What I learned: Sentiment analysis helps identify opinions in text. A pretrained transformer model can understand text and classify reviews without training a new model from scratch.
 
 ![output](output_day7.png)
 
