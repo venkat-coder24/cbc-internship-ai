@@ -1,10 +1,12 @@
 # Day 5: Save, load and explain your model
 
-What I built: ...
+What I built: Trained a Decision Tree model, saved it using joblib, loaded it again and predicted three Iris flowers.
 
-What it printed: ...
+What it printed: Successfully saved the model and predicted Setosa, Versicolor and Virginica. Petal length had the highest feature importance of 0.56
 
-What I learned: ...
+What I learned: A trained ML model can be saved and reused without training it again. Feature importance helps identify which measurements contribute most to predictions.
+
+
 
 ![output](output_day5.png)
 
