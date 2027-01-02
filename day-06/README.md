@@ -1,10 +1,10 @@
 # Day 6: Spam or not? Text classification
 
-What I built: ...
+What I built: Built an SMS spam detection model using TF-IDF vectorization and the Multinomial Naive Bayes algorithm
 
-What it printed: ...
+What it printed: Classified 200 messages with 100% test accuracy. The model correctly classified all 50 test messages and predicted three sample SMS messages
 
-What I learned: ...
+What I learned: TF-IDF converts text into numerical features, and Naive Bayes uses these features to classify messages as spam or ham. A confusion matrix helps evaluate classification performance
 
 ![output](output_day6.png)
 
